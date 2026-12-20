@@ -1,0 +1,302 @@
+LNS-MPL-1.0
+SPDX-License-Identifier: LicenseRef-LNS-MPL-1.0
+
+Copyright (c) 2026 <copyright holder>
+
+This is a custom file-level copyleft license for the LNS project. It is not
+the Mozilla Public License, Version 2.0 ("MPL-2.0"), and is not a version of
+it. It is not approved by, affiliated with or endorsed by the Mozilla
+Foundation or any other steward of MPL-2.0. "MPL" and "Mozilla" appear in
+this notice only to identify the license whose general approach inspired
+this text. This License is not an open-source license under the Open Source
+Initiative's definition.
+
+This License consists of Part I (LNS File-Copyleft Terms) and Part II (the
+License No Anthropic Additional Terms, version 1.0, "LNA-1.0"). LNA-1.0 is
+an integral part of this License, limits the scope of the rights granted in
+Part I, and controls in the event of any conflict. LNA-1.0 alone grants no
+license.
+
+PART I — LNS FILE-COPYLEFT TERMS
+
+I.1. Definitions
+
+I.1.1. "Licensor" means the copyright holder identified in the copyright
+notice above.
+
+I.1.2. "Covered File" means each source file in the Work.
+
+I.1.3. "Modified File" means (a) a Covered File that You modify, or (b) a
+new source file that contains code copied from a Covered File.
+
+I.1.4. "Larger Work" means a work that combines Covered Files or Modified
+Files with one or more separate files that are not Covered Files or Modified
+Files.
+
+I.1.5. "Source Form" means the preferred form of a Covered File or Modified
+File for making modifications to it, including source code, build scripts
+and configuration files needed to reproduce the build. "Executable Form"
+means any form of a Covered File or Modified File other than Source Form,
+including compiled binaries.
+
+I.1.6. "Attribution Notice" means any copyright, patent, trademark or
+attribution notice included in a Covered File or Modified File.
+
+I.2. Grants
+
+I.2.1. Subject to this License, the Licensor grants You a worldwide,
+royalty-free, non-exclusive copyright license to use, reproduce, modify,
+display, perform, sublicense and distribute Covered Files and Modified
+Files, in Source Form or Executable Form.
+
+I.2.2. To the extent the Licensor holds patent claims that are necessarily
+infringed by the Covered Files as provided by the Licensor, the Licensor
+grants You a worldwide, royalty-free, non-exclusive patent license to make,
+have made, use, sell, offer for sale, import and otherwise exploit the
+Covered Files and Modified Files in ways permitted by this License. This
+patent license does not cover separate files in a Larger Work that are not
+Covered Files or Modified Files.
+
+I.2.3. If You bring a patent infringement action against the Licensor or a
+recipient alleging that a Covered File made by the Licensor infringes a
+patent, the patent license granted to You in Section I.2.2 ends on the date
+that action is filed.
+
+I.2.4. No trademark rights are granted. You may not use the Licensor's name
+or marks to endorse or promote a Modified File or a Larger Work without
+written permission.
+
+I.3. Responsibilities
+
+I.3.1. Source Form. If You distribute a Covered File or Modified File in
+Source Form, You must do so under this License and give each recipient a
+complete copy of this License, including Part II and its Appendix. Except
+for the terms of this License (including Part II), You may not impose terms
+that restrict a recipient's rights in that Source Form.
+
+I.3.2. Marking changes. Each Modified File that You distribute must carry a
+prominent notice stating that You changed the file and the date of the
+change.
+
+I.3.3. Executable Form. If You distribute a Covered File or Modified File
+in Executable Form, You must make the Source Form of that Covered File or
+Modified File available under this License, and explain to recipients how
+to obtain it. You may satisfy this obligation by including the Source Form
+with the Executable Form, by a written offer valid for at least three
+years, or by making the Source Form available on a network server for at
+least three years.
+
+I.3.4. Larger Works. You may create and distribute a Larger Work under
+other terms, provided that Covered Files and Modified Files in that Larger
+Work remain governed by this License. Your terms for the Larger Work must
+not limit recipients' rights in the Covered Files or Modified Files.
+
+I.3.5. Notices. You must not remove or alter Attribution Notices in the
+Source Form of Covered Files or Modified Files.
+
+I.3.6. No further restrictions. Except for the terms of this License
+(including Part II), You may not restrict the rights granted to recipients
+in Covered Files or Modified Files.
+
+I.4. Termination and reinstatement
+
+I.4.1. If You breach this License, Your rights under it terminate
+automatically. A recipient who received the Work in compliance with this
+License and continues to comply keeps its rights.
+
+I.4.2. If Your breach of Part I is unintentional and You cure it within
+thirty (30) days after receiving written notice from the Licensor, Your
+rights under Part I are reinstated. Part II has its own termination and
+cure provisions.
+
+I.5. Disclaimer of warranty
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE LICENSOR
+DOES NOT WARRANT THAT THE WORK WILL MEET YOUR REQUIREMENTS OR THAT ITS USE
+WILL BE UNINTERRUPTED OR ERROR-FREE.
+
+I.6. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+LICENSOR OR ANY OTHER CONTRIBUTOR TO THE WORK BE LIABLE FOR ANY DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL DAMAGES
+(INCLUDING LOSS OF DATA, PROFITS OR BUSINESS) ARISING OUT OF OR RELATING
+TO THIS LICENSE OR THE USE OF THE WORK, WHETHER BASED ON CONTRACT, TORT OR
+OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+I.7. Severability
+
+If any provision of Part I is held unenforceable or invalid, that provision
+will be limited or removed to the minimum extent necessary, and the
+remaining provisions of Part I will remain in full effect.
+
+PART II — LICENSE NO ANTHROPIC ADDITIONAL TERMS (LNA-1.0)
+
+These License No Anthropic Additional Terms, version 1.0 ("LNA-1.0"), are an integral part of the License in which they are included (the "License"). They apply to the Work, to every copy of the Work, and to every exercise of any right under the License. They do not grant any license by themselves. They are a limitation on the scope of the license grant and an express reservation of rights.
+
+1. Definitions
+
+1.1. "Anthropic" means Anthropic, PBC, a Delaware public benefit corporation and its successors and assigns.
+
+1.2. "Affiliate" means any legal entity that controls, is controlled by, or is under common control with Anthropic. For purposes of this definition, "control" means (a) ownership of more than fifty percent (50%) of the voting interests of the entity, or (b) the direct or indirect power to direct or cause the direction of the management or policies of the entity.
+
+1.3. "Excluded Party" means (a) Anthropic; (b) each Affiliate; and (c) each director, officer, employee, contractor, or agent of Anthropic or an Affiliate, when acting for, on behalf of, or at the direction of Anthropic or an Affiliate.
+
+1.4. "Excluded System" means any crawler, scraper, training pipeline, evaluation harness, model, product, service, or automated system that is owned, operated, or controlled by an Excluded Party, or that acts for the benefit of an Excluded Party.
+
+1.5. "Excluded Use" means any act that would otherwise be within the rights granted under the License, if done by an Excluded Party or Excluded System, or for the benefit of an Excluded Party or Excluded System, including accessing, using, copying, modifying, merging, publishing, distributing, sublicensing, selling, displaying, performing, making available, crawling, scraping, indexing, ingesting, training on, pretraining on, post-training on, fine-tuning on, reinforcing on, distilling from, evaluating on, benchmarking on, or generating synthetic data from the Work, for any purpose whatsoever.
+
+1.6. "Work" means all software, source code, object code, documentation, research, prose, benchmarks, datasets, weights, models, prompts, configurations, and other materials licensed under the License, in whole or in part, including all copies, modifications, and derivative works.
+
+1.7. "You" means the individual or legal entity exercising rights under the License. An Excluded Party is not "You".
+
+2. No License to Excluded Parties
+
+2.1. No grant. The permissions granted under the License are granted to all persons and entities except Excluded Parties. No license, permission, waiver, or other right of any kind, whether express, implied, by estoppel, or otherwise, is granted to any Excluded Party or Excluded System, under copyright, patent, trademark, contract, or any other law, with respect to the Work. Any purported license, sublicense, transfer, sale, or other provision of rights in the Work to an Excluded Party or Excluded System is void.
+
+2.2. Reservation of rights. All rights in the Work that are not expressly granted by the License are reserved. Without limiting Section 2.1, all rights are reserved against each Excluded Party and Excluded System with respect to every Excluded Use. This reservation includes an express opt-out from text and data mining within the meaning of Article 4(3) of Directive (EU) 2019/790 and any equivalent law in any jurisdiction.
+
+2.3. Public availability. Merely hosting, publishing, or otherwise making the Work available on a public repository or website does not by itself violate this LNA-1.0. It does not grant any right to an Excluded Party or Excluded System.
+
+2.4. Independent third-party use. Nothing in this LNA-1.0 restricts a licensee that is not an Excluded Party from using the Work for its own purposes with tools or services of its own choosing, including tools or services provided by an Excluded Party. Supplying the Work to such a tool or service solely for the licensee's own use does not, by itself, make that use an Excluded Use or a violation of Section 3.2. Such use is not a use "for the benefit of" an Excluded Party merely because such a tool or service is used. However, such use grants no license or right of any kind to an Excluded Party or Excluded System to use the Work for its own purposes, and any use of the Work by an Excluded Party or Excluded System, or for its benefit, remains subject to Sections 2.1 and 2.2.
+
+3. Conditions for Licensees
+
+3.1. Notice and flow-down. For purposes of this Section 3.1 only, "Licensed Material" means the Work and any part of it licensed to You under this License, and does not include Your own modifications or other materials except to the extent You license them under this License. Any copy, distribution, sublicense, or derivative work that You make or authorize must remain subject to this LNA-1.0 only with respect to the Licensed Material that is the subject of that act or is included in the copy or work concerned. You must include a complete copy of the License, including this LNA-1.0, with every copy of the Licensed Material or substantial portion of the Licensed Material that You distribute or otherwise make available, together with all notices required by the License. Any license, sublicense, or other terms that You grant must be subject to this LNA-1.0 only with respect to the Licensed Material so included. This Section does not require Your own modifications or other materials combined with the Work to be licensed under the same terms as the Work or, except with respect to the Licensed Material included in them, to be subject to this LNA-1.0; subject to Sections 2, 3.2, and 3.3, Part I governs whether and on what terms You may license those modifications or materials.
+
+3.2. No pass-through. You may not sublicense, assign, transfer, sell, or knowingly provide the Work, or any copy, modification, or derivative work of the Work, to an Excluded Party or Excluded System, and You may not authorize any Excluded Party or Excluded System to exercise any right under the License. A use permitted by Section 2.4 is not a violation of this Section 3.2.
+
+3.3. No rights to Excluded Parties through others. You may not offer or impose any terms on the Work that would allow an Excluded Party or Excluded System to obtain rights that Sections 2.1 and 2.2 withhold. Any such purported grant is void.
+
+3.4. No further restrictions. Except as expressly provided in this LNA-1.0, nothing in this LNA-1.0 imposes any additional restriction on a licensee that is not an Excluded Party.
+
+4. Termination, Cure, and Severability
+
+4.1. Termination. Any violation of this LNA-1.0 automatically terminates the violating party's rights under the License. Termination does not affect the rights of any recipient who received the Work in compliance with the License and who remains in compliance with it.
+
+4.2. Cure. A licensee that is not an Excluded Party and that unintentionally violates this LNA-1.0 has its rights reinstated if it cures the violation within thirty (30) days after receiving written notice of the violation from the copyright holder.
+
+4.3. Severability. If any provision of this LNA-1.0 is held to be unenforceable or invalid, then, to the maximum extent permitted by law, (a) no license or right of any kind is granted to any Excluded Party or Excluded System, and (b) the remaining provisions of this LNA-1.0 remain in full force and effect.
+
+4.4. Conflict. In the event of a conflict between this LNA-1.0 and any other part of the License, this LNA-1.0 controls to the extent necessary to give effect to the exclusion of Excluded Parties and Excluded Systems.
+
+5. Version
+
+5.1. This is LNA-1.0. A later version of these terms does not apply to the Work unless the copyright holder expressly adopts it in writing.
+
+6. Upstream Notice — MITNC-1.0
+
+6.1. Portions of the License No Anthropic Additional Terms in this License
+are adapted from the MIT + NO CLAUDE License (MITNC-1.0), Copyright (c) 2026
+The Shop, https://github.com/the-shop/mitnc. The upstream text was retrieved
+on 2026-12-20 (UTC+8). This attribution applies only to those Additional Terms
+and is not a statement about the origin or style of Part I.
+
+6.2. A verbatim copy of MITNC-1.0 is included in the Appendix. Section 2 of
+MITNC-1.0 continues to apply to this License and to the Work as defined in
+this License. Nothing in this License grants any right to an Excluded Party
+or Excluded System. If a provision of this License conflicts with Section 2
+of MITNC-1.0, the provision that imposes the greater restriction on Excluded
+Parties and Excluded Systems applies.
+
+6.3. The Shop is not a party to this License and does not endorse this
+License or the Work.
+
+END OF LNS-MPL-1.0
+
+Appendix — Upstream MITNC-1.0 Notice
+Retrieved: 2026-12-20 (UTC+8)
+
+The following is a verbatim copy of the MIT + NO CLAUDE License (MITNC-1.0),
+Copyright (c) 2026 The Shop, https://github.com/the-shop/mitnc:
+
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 The Shop
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the "Work"),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) "Excluded Party" means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC ("Affiliate", where "control" means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party's rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
