@@ -22,11 +22,11 @@ LNS - License No Something (License No Anthropic and ...)
 
 | 文件 | 许可证名 | 蓝本 | SPDX 自定义标识 | 说明 |
 |---|---|---|---|---|
-| `LNA/MIT/LICENSE` | MIT-LNS-1.0 | MIT | `LicenseRef-MIT-LNS-1.0` | 不是 MIT License |
-| `LNA/GPL-3.0/LICENSE` | LNS-GPL-1.0 | GPL-3.0 | `LicenseRef-LNS-GPL-1.0` | 简化版强 copyleft，弱于 GNU GPL-3.0；不是 GNU GPL-3.0，与 GPL-3.0 不兼容 |
-| `LNA/AGPL-3.0/LICENSE` | LNS-AGPL-1.0 | AGPL-3.0 | `LicenseRef-LNS-AGPL-1.0` | 简化版网络 copyleft，弱于 GNU AGPL-3.0；不是 GNU AGPL-3.0，与 AGPL-3.0、GPL-3.0 不兼容 |
-| `LNA/Apache-2.0/LICENSE` | LNS-Apache-1.0 | Apache-2.0 | `LicenseRef-LNS-Apache-1.0` | 宽松许可；不是 Apache-2.0，与 Apache Software Foundation 无关联 |
-| `LNA/MPL-2.0/LICENSE` | LNS-MPL-1.0 | MPL-2.0 | `LicenseRef-LNS-MPL-1.0` | 文件级 copyleft；不是 MPL-2.0，与 Mozilla 无关联 |
+| [`LNA/MIT/LICENSE`](LNA/MIT/LICENSE) | MIT-LNS-1.0 | MIT | `LicenseRef-MIT-LNS-1.0` | 不是 MIT License |
+| [`LNA/GPL-3.0/LICENSE`](LNA/GPL-3.0/LICENSE) | LNS-GPL-1.0 | GPL-3.0 | `LicenseRef-LNS-GPL-1.0` | 简化版强 copyleft，弱于 GNU GPL-3.0；不是 GNU GPL-3.0，与 GPL-3.0 不兼容 |
+| [`LNA/AGPL-3.0/LICENSE`](LNA/AGPL-3.0/LICENSE) | LNS-AGPL-1.0 | AGPL-3.0 | `LicenseRef-LNS-AGPL-1.0` | 简化版网络 copyleft，弱于 GNU AGPL-3.0；不是 GNU AGPL-3.0，与 AGPL-3.0、GPL-3.0 不兼容 |
+| [`LNA/Apache-2.0/LICENSE`](LNA/Apache-2.0/LICENSE) | LNS-Apache-1.0 | Apache-2.0 | `LicenseRef-LNS-Apache-1.0` | 宽松许可；不是 Apache-2.0，与 Apache Software Foundation 无关联 |
+| [`LNA/MPL-2.0/LICENSE`](LNA/MPL-2.0/LICENSE) | LNS-MPL-1.0 | MPL-2.0 | `LicenseRef-LNS-MPL-1.0` | 文件级 copyleft；不是 MPL-2.0，与 Mozilla 无关联 |
 
 `LNA/LNA-1.0.md` 是各许可证的 Part II（License No Anthropic Additional Terms）。
 
@@ -102,11 +102,11 @@ The files under `LNA/` are custom modified licenses. MIT, GPL, AGPL, Apache and 
 
 | File | License name | Starting point | SPDX custom identifier | Note |
 |---|---|---|---|---|
-| `LNA/MIT/LICENSE` | MIT-LNS-1.0 | MIT | `LicenseRef-MIT-LNS-1.0` | Not the MIT License |
-| `LNA/GPL-3.0/LICENSE` | LNS-GPL-1.0 | GPL-3.0 | `LicenseRef-LNS-GPL-1.0` | Simplified strong copyleft, weaker than GNU GPL-3.0; not GNU GPL-3.0 and incompatible with GPL-3.0 |
-| `LNA/AGPL-3.0/LICENSE` | LNS-AGPL-1.0 | AGPL-3.0 | `LicenseRef-LNS-AGPL-1.0` | Simplified network copyleft, weaker than GNU AGPL-3.0; not GNU AGPL-3.0 and incompatible with AGPL-3.0 and GPL-3.0 |
-| `LNA/Apache-2.0/LICENSE` | LNS-Apache-1.0 | Apache-2.0 | `LicenseRef-LNS-Apache-1.0` | Permissive; not Apache-2.0 and not affiliated with the Apache Software Foundation |
-| `LNA/MPL-2.0/LICENSE` | LNS-MPL-1.0 | MPL-2.0 | `LicenseRef-LNS-MPL-1.0` | File-level copyleft; not MPL-2.0 and not affiliated with Mozilla |
+| [`LNA/MIT/LICENSE`](LNA/MIT/LICENSE) | MIT-LNS-1.0 | MIT | `LicenseRef-MIT-LNS-1.0` | Not the MIT License |
+| [`LNA/GPL-3.0/LICENSE`](LNA/GPL-3.0/LICENSE) | LNS-GPL-1.0 | GPL-3.0 | `LicenseRef-LNS-GPL-1.0` | Simplified strong copyleft, weaker than GNU GPL-3.0; not GNU GPL-3.0 and incompatible with GPL-3.0 |
+| [`LNA/AGPL-3.0/LICENSE`](LNA/AGPL-3.0/LICENSE) | LNS-AGPL-1.0 | AGPL-3.0 | `LicenseRef-LNS-AGPL-1.0` | Simplified network copyleft, weaker than GNU AGPL-3.0; not GNU AGPL-3.0 and incompatible with AGPL-3.0 and GPL-3.0 |
+| [`LNA/Apache-2.0/LICENSE`](LNA/Apache-2.0/LICENSE) | LNS-Apache-1.0 | Apache-2.0 | `LicenseRef-LNS-Apache-1.0` | Permissive; not Apache-2.0 and not affiliated with the Apache Software Foundation |
+| [`LNA/MPL-2.0/LICENSE`](LNA/MPL-2.0/LICENSE) | LNS-MPL-1.0 | MPL-2.0 | `LicenseRef-LNS-MPL-1.0` | File-level copyleft; not MPL-2.0 and not affiliated with Mozilla |
 
 `LNA/LNA-1.0.md` is Part II (the License No Anthropic Additional Terms) of each generated license.
 
